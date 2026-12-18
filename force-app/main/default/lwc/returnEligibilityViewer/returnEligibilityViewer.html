@@ -1,0 +1,48 @@
+<template>
+    <section class="eligibility-panel" aria-labelledby="eligibility-heading">
+        <h2 id="eligibility-heading">{labels.title}</h2>
+        <template if:true={isLoading}>
+            <p role="status">{labels.loading}</p>
+        </template>
+        <template if:true={errorMessage}>
+            <p role="alert">{errorMessage}</p>
+        </template>
+        <template if:true={isMissingOrder}>
+            <p>{labels.noOrder}</p>
+        </template>
+        <template if:true={hasLines}>
+            <ul class="line-list">
+                <template for:each={displayLines} for:item="line">
+                    <li key={line.lineId} class="line-item">
+                        <h3>{labels.product}: {line.productCode}</h3>
+                        <dl>
+                            <div><dt>{labels.quantity}</dt><dd>{line.quantity}</dd></div>
+                            <div><dt>{labels.shipDate}</dt><dd>{line.shipDate}</dd></div>
+                            <div><dt>{labels.status}</dt><dd>{line.dispositionLabel}</dd></div>
+                            <div><dt>{labels.reason}</dt><dd>{line.reasonLabel}</dd></div>
+                        </dl>
+                    </li>
+                </template>
+            </ul>
+        </template>
+        <template if:true={isEmpty}>
+            <p>{labels.noLines}</p>
+        </template>
+        <template if:true={approvalStatusError}>
+            <p role="alert">{approvalStatusError}</p>
+        </template>
+        <template if:true={hasApprovalStatuses}>
+            <h2>{labels.approvalTitle}</h2>
+            <ul class="line-list">
+                <template for:each={displayApprovals} for:item="approval">
+                    <li key={approval.returnOrderId} class="line-item">
+                        <dl>
+                            <div><dt>{labels.returnNumber}</dt><dd>{approval.returnOrderNumber}</dd></div>
+                            <div><dt>{labels.approvalStatus}</dt><dd>{approval.statusLabel}</dd></div>
+                        </dl>
+                    </li>
+                </template>
+            </ul>
+        </template>
+    </section>
+</template>
