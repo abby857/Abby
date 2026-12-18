@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LightningComponentBundle xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>67.0</apiVersion>
+    <isExposed>true</isExposed>
+    <masterLabel>Return Eligibility Viewer</masterLabel>
+    <description>Shows line-level return eligibility for an Order Summary detail page.</description>
+    <targets>
+        <target>lightningCommunity__Page</target>
+        <target>lightningCommunity__Default</target>
+    </targets>
+    <targetConfigs>
+        <targetConfig targets="lightningCommunity__Default">
+            <property name="orderSummaryId" type="String" label="Order Summary ID" description="Bind this property to the current order summary record ID." />
+        </targetConfig>
+    </targetConfigs>
+</LightningComponentBundle>

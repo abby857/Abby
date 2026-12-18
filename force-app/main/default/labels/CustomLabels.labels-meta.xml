@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomLabels xmlns="http://soap.sforce.com/2006/04/metadata">
+    <labels>
+        <fullName>Return_Eligibility_Eligible</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Eligible disposition</shortDescription>
+        <value>Eligible</value>
+    </labels>
+    <labels>
+        <fullName>Return_Eligibility_Invalid_Order</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Invalid order summary</shortDescription>
+        <value>The order could not be loaded.</value>
+    </labels>
+    <labels>
+        <fullName>Return_Eligibility_Loading</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Return eligibility loading</shortDescription>
+        <value>Loading return eligibility</value>
+    </labels>
+    <labels>
+        <fullName>Return_Eligibility_No_Lines</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>No order lines</shortDescription>
+        <value>No order lines were found for this order.</value>
+    </labels>
+    <labels>
+        <fullName>Return_Eligibility_No_Order</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>No order selected</shortDescription>
+        <value>Select an order to view line eligibility.</value>
+    </labels>
+    <labels>
+        <fullName>Return_Eligibility_Not_Returnable</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Not returnable disposition</shortDescription>
+        <value>Not returnable</value>
+    </labels>
+    <labels>
+        <fullName>Return_Eligibility_Outside_Window</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Expired disposition</shortDescription>
+        <value>Outside return window</value>
+    </labels>
+    <labels>
+        <fullName>Return_Eligibility_Product</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Product label</shortDescription>
+        <value>Product</value>
+    </labels>
+    <labels>
+        <fullName>Return_Eligibility_Quantity</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Quantity label</shortDescription>
+        <value>Quantity</value>
+    </labels>
+    <labels>
+        <fullName>Return_Eligibility_Read_Error</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Order line read error</shortDescription>
+        <value>Order line eligibility is temporarily unavailable.</value>
+    </labels>
+    <labels>
+        <fullName>Return_Eligibility_Reason</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Eligibility reason label</shortDescription>
+        <value>Reason</value>
+    </labels>
+    <labels>
+        <fullName>Return_Eligibility_Reason_Eligible</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Eligible reason</shortDescription>
+        <value>This item is within the return window.</value>
+    </labels>
+    <labels>
+        <fullName>Return_Eligibility_Reason_Expired</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Expired window reason</shortDescription>
+        <value>This item is outside the return window.</value>
+    </labels>
+    <labels>
+        <fullName>Return_Eligibility_Reason_Not_Returnable</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Not returnable reason</shortDescription>
+        <value>This product type is not eligible for return.</value>
+    </labels>
+    <labels>
+        <fullName>Return_Eligibility_Reason_Review</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Review reason</shortDescription>
+        <value>Contact customer service to confirm eligibility.</value>
+    </labels>
+    <labels>
+        <fullName>Return_Eligibility_Reason_Warranty</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Warranty reason</shortDescription>
+        <value>This item should follow the warranty process.</value>
+    </labels>
+    <labels>
+        <fullName>Return_Eligibility_Review</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Review disposition</shortDescription>
+        <value>Needs review</value>
+    </labels>
+    <labels>
+        <fullName>Return_Eligibility_Ship_Date</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Ship date label</shortDescription>
+        <value>Ship date</value>
+    </labels>
+    <labels>
+        <fullName>Return_Eligibility_Status</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Eligibility status label</shortDescription>
+        <value>Eligibility</value>
+    </labels>
+    <labels>
+        <fullName>Return_Eligibility_Title</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Return eligibility title</shortDescription>
+        <value>Return eligibility</value>
+    </labels>
+    <labels>
+        <fullName>Return_Eligibility_Warranty</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Warranty disposition</shortDescription>
+        <value>Warranty path</value>
+    </labels>
+    <labels>
+        <fullName>Return_Approval_Title</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Return approval status section title</shortDescription>
+        <value>Return approval status</value>
+    </labels>
+    <labels>
+        <fullName>Return_Approval_Number</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Return number label</shortDescription>
+        <value>Return number</value>
+    </labels>
+    <labels>
+        <fullName>Return_Approval_Status_Label</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Return approval status label</shortDescription>
+        <value>Approval</value>
+    </labels>
+    <labels>
+        <fullName>Return_Approval_Pending</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Pending return approval status</shortDescription>
+        <value>Awaiting review</value>
+    </labels>
+    <labels>
+        <fullName>Return_Approval_Approved</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Approved return approval status</shortDescription>
+        <value>Approved</value>
+    </labels>
+    <labels>
+        <fullName>Return_Approval_Rejected</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Rejected return approval status</shortDescription>
+        <value>Not approved</value>
+    </labels>
+    <labels>
+        <fullName>Return_Approval_Status_Read_Error</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Return approval status read error</shortDescription>
+        <value>Return approval status is temporarily unavailable.</value>
+    </labels>
+</CustomLabels>
